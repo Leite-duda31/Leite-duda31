@@ -25,6 +25,6 @@ Projeto de script de reconhecimento em python, mult-threading.
 
 Atualmente disponível para projetos freelance em: Automação de planilhas e tarefas, Web scraping, Limpeza de banco de dados e agentes de IA.  
 
-Contexto Acadêmico: Cursando o 9º ano, estou me preparando como autodidata e através de um curso preparatório para ingressar na primeira turma do curso de TI na ETEC.  
+Contexto Acadêmico: Cursando o 1 ano do ensino médio.  
 
 Aqui está meu linkedin para me contatar e conversar: www.linkedin.com/in/eduarda-leite-9a9b71358
