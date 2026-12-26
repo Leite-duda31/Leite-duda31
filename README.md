@@ -5,23 +5,22 @@ Atualmente, meu foco é Infraestrutura de TI e Segurança Cibernética. Com dom�
 Meu objetivo é me tornar Arquiteta de Segurança, aplicando lógica analítica e execução precisa para proteger ativos e dados críticos. Tenho a capacidade de compreender e me comunicar em contextos formais e técnicos em inglês. Além disso, possuo experiência prática em conscientização sobre os perigos cibernéticos. 
 
 
-Certificações Técnicas
+### Certificações Técnicas
 
-• Trilha Completa Analista de Cibersegurança Júnior (Cisco Networking Academy):
-Gerenciamento de Ameaças Cibernéticas (Concluído)
-Defesa de Rede (Concluído)
-Segurança de Endpoint (Concluído)
-Dispositivos de Rede e Configuração Inicial (Concluído)
-Conceitos Básicos de Redes (Concluído)
-Introdução à Cibersegurança (Concluído)
-(Preparação concluída para o exame de certificação Cisco CCST Cybersecurity)
-  
-Microsoft SC-100: Arquiteto de Segurança Cibernética (28 horas)
-Sensibilização para a Segurança Digital (Cisco / AINET)
-Jornada Python: Automação, IA, Conexão Cliente-Servidor e Análise de Dados
-Excel na Prática: Fundação Bradesco (16 horas)
-Inglês (Do Zero à Fluência): Níveis Iniciante, Básico e Intermediário (Concluídos — 60 horas)
-Informática Básica (Redes e Hardware) & Micro:bit (Aprendizagem Diamante)
+- **Trilha Completa Analista de Cibersegurança Júnior (Cisco Networking Academy):**
+  - Gerenciamento de Ameaças Cibernéticas *(Concluído)*
+  - Defesa de Rede *(Concluído)*
+  - Segurança de Endpoint *(Concluído)*
+  - Dispositivos de Rede e Configuração Inicial *(Concluído)*
+  - Conceitos Básicos de Redes *(Concluído)*
+  - Introdução à Cibersegurança *(Concluído)*
+  - *(Preparação concluída para o exame de certificação Cisco CCST Cybersecurity)*
+- **Microsoft SC-100:** Arquiteto de Segurança Cibernética (28 horas)
+- **Sensibilização para a Segurança Digital** (Cisco / AINET)
+- **Jornada Python:** Automação, IA, Conexão Cliente-Servidor e Análise de Dados
+- **Excel na Prática:** Fundação Bradesco (16 horas)
+- **Inglês (Do Zero à Fluência):** Níveis Iniciante, Básico e Intermediário *(Concluídos — 60 horas)*
+- **Informática Básica (Redes e Hardware)** & **Micro:bit (Aprendizagem Diamante)**
 
 Experiência Prática e Projetos: Configuração de Laboratório (Metasploitable 3 e Kali Linux), e reconhecimento.
 Desenvolvimento em Python: 
